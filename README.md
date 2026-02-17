@@ -56,40 +56,7 @@ A premium 4-page interactive executive dashboard transforming campus placement d
 - **What-If Gauge**: Interactive placement probability calculator
 - **Top 10 Students**: Ranked by custom Success Score
 
-## 🚀 Quick Start
 
-### Option 1: Interactive Web Dashboard
-
-1. **Open the dashboard:**
-   ```bash
-   # Simply open index.html in your browser
-   # Or use a local server:
-   python -m http.server 8000
-   ```
-
-2. **Navigate to:** `http://localhost:8000`
-
-3. **Explore:**
-   - Use the left sidebar to filter data
-   - Click tabs to navigate between pages
-   - Hover over charts for detailed insights
-   - Adjust What-If sliders on Page 4
-
-### Option 2: Generate 4K Exports
-
-1. **Install dependencies:**
-   ```bash
-   pip install pandas numpy plotly kaleido
-   ```
-
-2. **Run the export script:**
-   ```bash
-   python export_dashboard.py
-   ```
-
-3. **Output:**
-   - 9 high-resolution (4K) visualizations in `dashboard_exports/`
-   - Executive Summary Report (Markdown)
 
 ## 🎯 Features
 
@@ -246,10 +213,8 @@ The dashboard expects a CSV file with the following columns:
 
 This project is created for educational and analytical purposes.
 
-## 👨‍💻 Author
-
-Created by Antigravity - Expert BI Architect & Data Storyteller
 
 ---
 
 **Elite Career Path Intelligence Suite** - Transforming Data into Strategic Career Insights 🚀
+
