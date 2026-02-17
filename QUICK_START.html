@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Career Path - Quick Start Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0e1a 0%, #1a1f2e 100%);
+            color: #f8fafc;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(26, 31, 46, 0.8);
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin: 2rem 0 1rem;
+            color: #10b981;
+            border-bottom: 2px solid #10b981;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin: 1.5rem 0 0.75rem;
+            color: #34d399;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #cbd5e1;
+        }
+
+        .highlight {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid #10b981;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 1rem 1rem 1rem 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 16px rgba(16, 185, 129, 0.3);
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(16, 185, 129, 0.4);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .feature-card {
+            background: rgba(42, 49, 66, 0.6);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            border-color: #10b981;
+            box-shadow: 0 4px 16px rgba(16, 185, 129, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-title {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #10b981;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-desc {
+            font-size: 0.875rem;
+            color: #94a3b8;
+        }
+
+        code {
+            background: rgba(10, 14, 26, 0.8);
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        .code-block {
+            background: rgba(10, 14, 26, 0.9);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            overflow-x: auto;
+        }
+
+        .code-block code {
+            background: none;
+            border: none;
+            padding: 0;
+            display: block;
+            white-space: pre;
+        }
+
+        ul {
+            margin: 1rem 0 1rem 2rem;
+            color: #cbd5e1;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .status-success {
+            background: rgba(16, 185, 129, 0.2);
+            color: #34d399;
+            border: 1px solid #10b981;
+        }
+
+        .status-info {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            border: 1px solid #3b82f6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎓 Elite Career Path Intelligence Suite</h1>
+        <p style="font-size: 1.125rem; color: #10b981; margin-bottom: 2rem;">
+            Quick Start Guide - Your Premium 4-Page Executive Dashboard
+        </p>
+
+        <div class="highlight">
+            <strong>✅ Status:</strong> <span class="status status-success">READY TO USE</span><br>
+            <strong>🎨 Theme:</strong> Midnight Emerald & Slate<br>
+            <strong>📊 Pages:</strong> 4 Interactive Dashboards<br>
+            <strong>🔧 Tech:</strong> HTML5 + CSS3 + JavaScript + Plotly.js
+        </div>
+
+        <h2>🚀 Getting Started (3 Simple Steps)</h2>
+
+        <h3>Step 1: Start the Local Server</h3>
+        <p>Open your terminal/command prompt in this folder and run:</p>
+        <div class="code-block">
+            <code>python -m http.server 8000</code>
+        </div>
+        <p><em>Alternative (if you have Node.js):</em></p>
+        <div class="code-block">
+            <code>npx serve -p 8000</code>
+        </div>
+
+        <h3>Step 2: Open in Browser</h3>
+        <p>Click the button below or manually navigate to:</p>
+        <a href="http://localhost:8000/index.html" class="button" target="_blank">
+            🚀 Launch Dashboard
+        </a>
+        <div class="code-block">
+            <code>http://localhost:8000/index.html</code>
+        </div>
+
+        <h3>Step 3: Explore!</h3>
+        <p>Use the interactive features:</p>
+        <ul>
+            <li><strong>Left Sidebar:</strong> Apply filters to slice data</li>
+            <li><strong>Top Tabs:</strong> Navigate between 4 pages</li>
+            <li><strong>Charts:</strong> Hover for detailed tooltips</li>
+            <li><strong>Page 4:</strong> Adjust What-If sliders</li>
+        </ul>
+
+        <h2>📊 Dashboard Pages Overview</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <div class="feature-title">Page 1: Executive Health</div>
+                <div class="feature-desc">
+                    Placement rate, salary KPIs, Sankey flow diagram, and sunburst chart
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">Page 2: Skill-Salary Matrix</div>
+                <div class="feature-desc">
+                    Correlation analysis, skill heatmap, academic comparison, and AI insights
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <div class="feature-title">Page 3: ROI & Market</div>
+                <div class="feature-desc">
+                    Gender pay gap, city tier premium, violin plots, and bubble charts
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <div class="feature-title">Page 4: Persona Lab</div>
+                <div class="feature-desc">
+                    3 student personas, What-If gauge, and top 10 high-potential students
+                </div>
+            </div>
+        </div>
+
+        <h2>🎨 Key Features</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎭</div>
+                <div class="feature-title">Premium Design</div>
+                <div class="feature-desc">
+                    Glassmorphic cards, emerald accents, smooth animations
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <div class="feature-title">Global Filters</div>
+                <div class="feature-desc">
+                    Gender, City Tier, Degree, HSC Stream, Backlogs slider
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📈</div>
+                <div class="feature-title">12+ Visualizations</div>
+                <div class="feature-desc">
+                    Interactive Plotly charts with hover tooltips
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <div class="feature-title">Smart Analytics</div>
+                <div class="feature-desc">
+                    AI insights, persona clustering, success scoring
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <div class="feature-title">Responsive</div>
+                <div class="feature-desc">
+                    Perfect on desktop, tablet, and mobile devices
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-title">Real-Time Updates</div>
+                <div class="feature-desc">
+                    Instant filtering across all visualizations
+                </div>
+            </div>
+        </div>
+
+        <h2>📁 Project Files</h2>
+
+        <ul>
+            <li><code>index.html</code> - Main dashboard page</li>
+            <li><code>styles.css</code> - Midnight Emerald theme</li>
+            <li><code>app.js</code> - Analytics engine</li>
+            <li><code>campus_placement_data.csv</code> - Your data</li>
+            <li><code>export_dashboard.py</code> - 4K export generator</li>
+            <li><code>README.md</code> - Full documentation</li>
+            <li><code>PROJECT_SUMMARY.md</code> - Feature overview</li>
+            <li><code>QUICK_START.html</code> - This guide</li>
+        </ul>
+
+        <h2>🎯 Optional: Generate 4K Exports</h2>
+
+        <p>To create high-resolution images for presentations:</p>
+
+        <h3>1. Install Dependencies</h3>
+        <div class="code-block">
+            <code>python -m pip install pandas numpy plotly kaleido</code>
+        </div>
+
+        <h3>2. Run Export Script</h3>
+        <div class="code-block">
+            <code>python export_dashboard.py</code>
+        </div>
+
+        <h3>3. Find Outputs</h3>
+        <p>Check the <code>dashboard_exports/</code> folder for:</p>
+        <ul>
+            <li>9 high-resolution (4K) PNG visualizations</li>
+            <li>1 Executive Summary Report (Markdown)</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>💡 Note:</strong> The export script requires valid placement data in your CSV.
+            The interactive dashboard is the primary deliverable and works perfectly!
+        </div>
+
+        <h2>🌟 Success Score Formula</h2>
+
+        <p>The dashboard ranks students using this custom algorithm:</p>
+
+        <div class="code-block">
+            <code>Success Score = 
+  Degree % × 0.20 +
+  Technical Skills × 0.25 +
+  Soft Skills × 0.15 +
+  Aptitude × 0.15 +
+  Projects × 3.0 +
+  Certifications × 2.5 +
+  Internships × 3.5 +
+  Placed Bonus × 10 -
+  Backlogs × 2.0</code>
+        </div>
+
+        <h2>📞 Need Help?</h2>
+
+        <p>All files are well-documented with:</p>
+        <ul>
+            <li>Clear comments in code</li>
+            <li>Descriptive variable names</li>
+            <li>Modular, reusable functions</li>
+            <li>Error handling</li>
+        </ul>
+
+        <p>Check <code>README.md</code> for detailed documentation and <code>PROJECT_SUMMARY.md</code> for a complete
+            feature list.</p>
+
+        <div class="highlight" style="margin-top: 3rem; text-align: center;">
+            <h3 style="color: #34d399; margin: 0 0 1rem 0;">🎉 Ready to Explore!</h3>
+            <p style="margin-bottom: 1rem;">Click the button below to launch your Elite Career Path Intelligence Suite
+            </p>
+            <a href="http://localhost:8000/index.html" class="button" target="_blank">
+                🚀 Launch Dashboard Now
+            </a>
+        </div>
+
+        <p style="text-align: center; margin-top: 3rem; color: #94a3b8; font-size: 0.875rem;">
+            <em>Powered by Antigravity - Expert BI Architect & Data Storyteller</em><br>
+            <em>Theme: Midnight Emerald & Slate | February 2026</em>
+        </p>
+    </div>
+</body>
+
+</html>

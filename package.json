@@ -1,0 +1,16 @@
+{
+  "name": "new-folder-(2)",
+  "version": "1.0.0",
+  "description": "A premium 4-page interactive executive dashboard transforming campus placement data into strategic insights.",
+  "main": "app.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jsdom": "^28.0.0",
+    "vitest": "^4.0.18"
+  }
+}
